@@ -1,0 +1,6 @@
+CWND cwnd=1 ssthresh=64 phase=slow_start
+SEND seq=0 size=777
+ACK ack=0 rtt=40.216
+RTT sample=40.216 estimated=40.216 deviation=20.108 timeout=120.649
+COMPLETE segments=1 retransmissions=0 time=87.416
+STATS segments_sent=1 retransmissions=0 dup_acks=0 timeouts=0 final_cwnd=1 avg_rtt=40.216 total_time=87.416
